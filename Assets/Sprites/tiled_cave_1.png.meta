@@ -1,0 +1,2067 @@
+fileFormatVersion: 2
+guid: 7ea16b9eb38b968448ff5c697b0281be
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9062540289294595403
+    second: tiled_cave_1_0
+  - first:
+      213: 6143805298015518500
+    second: tiled_cave_1_1
+  - first:
+      213: -5333432638515024950
+    second: tiled_cave_1_2
+  - first:
+      213: -755004342100089386
+    second: tiled_cave_1_3
+  - first:
+      213: 7595226279624609421
+    second: tiled_cave_1_4
+  - first:
+      213: 1856893610671045862
+    second: tiled_cave_1_5
+  - first:
+      213: -6341449379104093566
+    second: tiled_cave_1_6
+  - first:
+      213: -2580854161947438980
+    second: tiled_cave_1_7
+  - first:
+      213: -1995190302575578526
+    second: tiled_cave_1_8
+  - first:
+      213: 2557221147769842982
+    second: tiled_cave_1_9
+  - first:
+      213: 1803679423631659079
+    second: tiled_cave_1_10
+  - first:
+      213: 5001828837890929671
+    second: tiled_cave_1_11
+  - first:
+      213: -372189996995798100
+    second: tiled_cave_1_12
+  - first:
+      213: -9198789316473770462
+    second: tiled_cave_1_13
+  - first:
+      213: -4322874644082926987
+    second: tiled_cave_1_14
+  - first:
+      213: -4246978105739064085
+    second: tiled_cave_1_15
+  - first:
+      213: -5788282888679380030
+    second: tiled_cave_1_16
+  - first:
+      213: 1242615838909178183
+    second: tiled_cave_1_17
+  - first:
+      213: -1306669989991511498
+    second: tiled_cave_1_18
+  - first:
+      213: 6796988645933123790
+    second: tiled_cave_1_19
+  - first:
+      213: -4809028499631494584
+    second: tiled_cave_1_20
+  - first:
+      213: -5452457047634884970
+    second: tiled_cave_1_21
+  - first:
+      213: 7927546472913079692
+    second: tiled_cave_1_22
+  - first:
+      213: 7360189527392212869
+    second: tiled_cave_1_23
+  - first:
+      213: -4145283454720476872
+    second: tiled_cave_1_24
+  - first:
+      213: 1229124054159009065
+    second: tiled_cave_1_25
+  - first:
+      213: -7730119701044881401
+    second: tiled_cave_1_26
+  - first:
+      213: -5428341151820509928
+    second: tiled_cave_1_27
+  - first:
+      213: 8493058743408611889
+    second: tiled_cave_1_28
+  - first:
+      213: 6599025685904168313
+    second: tiled_cave_1_29
+  - first:
+      213: 6336075761636897112
+    second: tiled_cave_1_30
+  - first:
+      213: -4890839376311277186
+    second: tiled_cave_1_31
+  - first:
+      213: 6138829865459247214
+    second: tiled_cave_1_32
+  - first:
+      213: -4618073846970819959
+    second: tiled_cave_1_33
+  - first:
+      213: -6101047011815913539
+    second: tiled_cave_1_34
+  - first:
+      213: -2405923916547928166
+    second: tiled_cave_1_35
+  - first:
+      213: -3436109049467652431
+    second: tiled_cave_1_36
+  - first:
+      213: -4116988750745179266
+    second: tiled_cave_1_37
+  - first:
+      213: 4541791419788743025
+    second: tiled_cave_1_38
+  - first:
+      213: -6285531550164320398
+    second: tiled_cave_1_39
+  - first:
+      213: -288313746613422816
+    second: tiled_cave_1_40
+  - first:
+      213: 7891653948282400480
+    second: tiled_cave_1_41
+  - first:
+      213: -2984161585574317532
+    second: tiled_cave_1_42
+  - first:
+      213: -249935170542140804
+    second: tiled_cave_1_43
+  - first:
+      213: 885958310015173321
+    second: tiled_cave_1_44
+  - first:
+      213: 1636875075786646133
+    second: tiled_cave_1_45
+  - first:
+      213: 6569374174417838155
+    second: tiled_cave_1_46
+  - first:
+      213: 7108144153543064280
+    second: tiled_cave_1_47
+  - first:
+      213: 6998390613249403222
+    second: tiled_cave_1_48
+  - first:
+      213: -945441092315414722
+    second: tiled_cave_1_49
+  - first:
+      213: 809010418942054930
+    second: tiled_cave_1_50
+  - first:
+      213: 1868635064555832276
+    second: tiled_cave_1_51
+  - first:
+      213: -7328089798345298216
+    second: tiled_cave_1_52
+  - first:
+      213: -2080880826646185612
+    second: tiled_cave_1_53
+  - first:
+      213: 8653415718769067228
+    second: tiled_cave_1_54
+  - first:
+      213: 3666387193061875171
+    second: tiled_cave_1_55
+  - first:
+      213: -8092074193842788586
+    second: tiled_cave_1_56
+  - first:
+      213: -7369371672803531016
+    second: tiled_cave_1_57
+  - first:
+      213: 4949259044206058065
+    second: tiled_cave_1_58
+  - first:
+      213: 6002064963269375661
+    second: tiled_cave_1_59
+  - first:
+      213: -3786682577812856267
+    second: tiled_cave_1_60
+  - first:
+      213: -6957825734982437104
+    second: tiled_cave_1_61
+  - first:
+      213: -2142055483230518516
+    second: tiled_cave_1_62
+  - first:
+      213: -6024776562083521087
+    second: tiled_cave_1_63
+  - first:
+      213: 5781708350802363945
+    second: tiled_cave_1_64
+  - first:
+      213: -2345661239290269989
+    second: tiled_cave_1_65
+  - first:
+      213: 3640551421400351251
+    second: tiled_cave_1_66
+  - first:
+      213: 7806686191241061927
+    second: tiled_cave_1_67
+  - first:
+      213: 6408081349077783371
+    second: tiled_cave_1_68
+  - first:
+      213: 3497971069109564900
+    second: tiled_cave_1_69
+  - first:
+      213: 3883104916754348996
+    second: tiled_cave_1_70
+  - first:
+      213: -5733548100717425720
+    second: tiled_cave_1_71
+  - first:
+      213: -7470293086629847396
+    second: tiled_cave_1_72
+  - first:
+      213: -5905573835686807365
+    second: tiled_cave_1_73
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 65
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tiled_cave_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1791
+        width: 1024
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ba0eed4f936b3280800000000000000
+      internalID: -9062540289294595403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1663
+        width: 1024
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42fb0650e5e234550800000000000000
+      internalID: 6143805298015518500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1535
+        width: 513
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb66d3e547dbf5b0800000000000000
+      internalID: -5333432638515024950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_3
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 1535
+        width: 78
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d52f311d8fa585f0800000000000000
+      internalID: -755004342100089386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_4
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1409
+        width: 51
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e8cb16f0aa76960800000000000000
+      internalID: 7595226279624609421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_5
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 1409
+        width: 51
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec7db196e205c910800000000000000
+      internalID: 1856893610671045862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_6
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 1419
+        width: 51
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a016d5365aef7a0800000000000000
+      internalID: -6341449379104093566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_7
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 1419
+        width: 51
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c70d80c40d6fe2cd0800000000000000
+      internalID: -2580854161947438980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_8
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1409
+        width: 51
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262bda3adf8af44e0800000000000000
+      internalID: -1995190302575578526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_9
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 1409
+        width: 51
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d20fcc5131d7320800000000000000
+      internalID: 2557221147769842982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_10
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 1419
+        width: 50
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7401f3621e4f70910800000000000000
+      internalID: 1803679423631659079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_11
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 1419
+        width: 51
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7043bc5c3d01a6540800000000000000
+      internalID: 5001828837890929671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_12
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 1408
+        width: 46
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab9c107b27b5daf0800000000000000
+      internalID: -372189996995798100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_13
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 1419
+        width: 29
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e2ceb9ad5575080800000000000000
+      internalID: -9198789316473770462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_14
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 1433
+        width: 46
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ad4ee2a601204c0800000000000000
+      internalID: -4322874644082926987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_15
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1419
+        width: 29
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beccf8e0ae3bf05c0800000000000000
+      internalID: -4246978105739064085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_16
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 1409
+        width: 46
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb2bc06163ebafa0800000000000000
+      internalID: -5788282888679380030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_17
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 1419
+        width: 28
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 741a4769588ae3110800000000000000
+      internalID: 1242615838909178183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_18
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 1433
+        width: 46
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63a84ef2196cddde0800000000000000
+      internalID: -1306669989991511498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_19
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 1419
+        width: 28
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec805375921c35e50800000000000000
+      internalID: 6796988645933123790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_20
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1292
+        width: 56
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a2cb41f06e24db0800000000000000
+      internalID: -4809028499631494584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_21
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1281
+        width: 29
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 696c5aa143bf454b0800000000000000
+      internalID: -5452457047634884970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_22
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 1291
+        width: 54
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d8262e38d440e60800000000000000
+      internalID: 7927546472913079692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_23
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 1281
+        width: 29
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58753c31165a42660800000000000000
+      internalID: 7360189527392212869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_24
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 1290
+        width: 58
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 839f41c19aef876c0800000000000000
+      internalID: -4145283454720476872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_25
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 1281
+        width: 33
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9252909a0d9be0110800000000000000
+      internalID: 1229124054159009065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_26
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 1290
+        width: 58
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70898fb761919b490800000000000000
+      internalID: -7730119701044881401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_27
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 1279
+        width: 33
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81d8a16ab78aaa4b0800000000000000
+      internalID: -5428341151820509928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_28
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1153
+        width: 51
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1325561dde76dd570800000000000000
+      internalID: 8493058743408611889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_29
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 1153
+        width: 51
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9751fffe5e2749b50800000000000000
+      internalID: 6599025685904168313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_30
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 1151
+        width: 46
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8517452d5534ee750800000000000000
+      internalID: 6336075761636897112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_31
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 1161
+        width: 56
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e792971008f302cb0800000000000000
+      internalID: -4890839376311277186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_32
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1153
+        width: 51
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e68e14bdc31813550800000000000000
+      internalID: 6138829865459247214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_33
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 1153
+        width: 51
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a58c4cd4e49efb0800000000000000
+      internalID: -4618073846970819959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_34
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 1153
+        width: 46
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db701c6411ab45ba0800000000000000
+      internalID: -6101047011815913539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_35
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 1157
+        width: 56
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f4b8de1f07c9ed0800000000000000
+      internalID: -2405923916547928166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_36
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 1153
+        width: 51
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b6b9f8560d7050d0800000000000000
+      internalID: -3436109049467652431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_37
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 1152
+        width: 51
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7bed8f3b848dd6c0800000000000000
+      internalID: -4116988750745179266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_38
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 1163
+        width: 51
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 171dc6c9b3fa70f30800000000000000
+      internalID: 4541791419788743025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_39
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 1163
+        width: 51
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ff1f77b5e45c8a0800000000000000
+      internalID: -6285531550164320398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_40
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 1153
+        width: 51
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025be3dcc24bffbf0800000000000000
+      internalID: -288313746613422816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_41
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 1153
+        width: 51
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee6ea54479c48d60800000000000000
+      internalID: 7891653948282400480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_42
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 1162
+        width: 55
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 422f97349d02696d0800000000000000
+      internalID: -2984161585574317532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_43
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 1161
+        width: 54
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7285fe594d088cf0800000000000000
+      internalID: -249935170542140804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_44
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1025
+        width: 51
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c28242936e8b4c00800000000000000
+      internalID: 885958310015173321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_45
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 1025
+        width: 51
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57224f9753957b610800000000000000
+      internalID: 1636875075786646133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_46
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 1025
+        width: 46
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b40ecce610b1b2b50800000000000000
+      internalID: 6569374174417838155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_47
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 1033
+        width: 56
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8da3434727335a260800000000000000
+      internalID: 7108144153543064280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_48
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 905
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 659a8260f274f1160800000000000000
+      internalID: 6998390613249403222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_49
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 905
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f7b70f55e11e2f0800000000000000
+      internalID: -945441092315414722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_50
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 905
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21291a090be2a3b00800000000000000
+      internalID: 809010418942054930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_51
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 905
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d380b5d0b9bee910800000000000000
+      internalID: 1868635064555832276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_52
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 905
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dee67f77256d4a90800000000000000
+      internalID: -7328089798345298216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_53
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 907
+        width: 23
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47935d3c9e93f13e0800000000000000
+      internalID: -2080880826646185612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_54
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 906
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd4030b9fbb171870800000000000000
+      internalID: 8653415718769067228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_55
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 908
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ed9e7b0abf91e230800000000000000
+      internalID: 3666387193061875171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_56
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 907
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61725e3f46d23bf80800000000000000
+      internalID: -8092074193842788586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_57
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 781
+        width: 12
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f628b8128bbab990800000000000000
+      internalID: -7369371672803531016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_58
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 776
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a9a4fd0ec4fa440800000000000000
+      internalID: 4949259044206058065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_59
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 781
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da63d76a84e9b4350800000000000000
+      internalID: 6002064963269375661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_60
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 777
+        width: 31
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532ed481240037bc0800000000000000
+      internalID: -3786682577812856267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_61
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 774
+        width: 36
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 017fc41bb56d07f90800000000000000
+      internalID: -6957825734982437104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_62
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 775
+        width: 52
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c030ed813e3e542e0800000000000000
+      internalID: -2142055483230518516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_63
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 781
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cd99ed23a1b36ca0800000000000000
+      internalID: -6024776562083521087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_64
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 772
+        width: 58
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9260c7cbc11cc3050800000000000000
+      internalID: 5781708350802363945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_65
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 782
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde63bcd789827fd0800000000000000
+      internalID: -2345661239290269989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_66
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 768
+        width: 50
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3128c13ba36d58230800000000000000
+      internalID: 3640551421400351251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_67
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 772
+        width: 57
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 726eed5babbe65c60800000000000000
+      internalID: 7806686191241061927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_68
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 777
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b43569719041ee850800000000000000
+      internalID: 6408081349077783371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_69
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 770
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e57ed0872a4b8030800000000000000
+      internalID: 3497971069109564900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_70
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 772
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb37b4295f83e530800000000000000
+      internalID: 3883104916754348996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_71
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 770
+        width: 62
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb4f1a41685e60b0800000000000000
+      internalID: -5733548100717425720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_72
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 318
+        width: 1024
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9e1f5b5400345890800000000000000
+      internalID: -7470293086629847396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tiled_cave_1_73
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 255
+        width: 769
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb8fb01b2ef2b0ea0800000000000000
+      internalID: -5905573835686807365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tiled_cave_1_0: -9062540289294595403
+      tiled_cave_1_1: 6143805298015518500
+      tiled_cave_1_10: 1803679423631659079
+      tiled_cave_1_11: 5001828837890929671
+      tiled_cave_1_12: -372189996995798100
+      tiled_cave_1_13: -9198789316473770462
+      tiled_cave_1_14: -4322874644082926987
+      tiled_cave_1_15: -4246978105739064085
+      tiled_cave_1_16: -5788282888679380030
+      tiled_cave_1_17: 1242615838909178183
+      tiled_cave_1_18: -1306669989991511498
+      tiled_cave_1_19: 6796988645933123790
+      tiled_cave_1_2: -5333432638515024950
+      tiled_cave_1_20: -4809028499631494584
+      tiled_cave_1_21: -5452457047634884970
+      tiled_cave_1_22: 7927546472913079692
+      tiled_cave_1_23: 7360189527392212869
+      tiled_cave_1_24: -4145283454720476872
+      tiled_cave_1_25: 1229124054159009065
+      tiled_cave_1_26: -7730119701044881401
+      tiled_cave_1_27: -5428341151820509928
+      tiled_cave_1_28: 8493058743408611889
+      tiled_cave_1_29: 6599025685904168313
+      tiled_cave_1_3: -755004342100089386
+      tiled_cave_1_30: 6336075761636897112
+      tiled_cave_1_31: -4890839376311277186
+      tiled_cave_1_32: 6138829865459247214
+      tiled_cave_1_33: -4618073846970819959
+      tiled_cave_1_34: -6101047011815913539
+      tiled_cave_1_35: -2405923916547928166
+      tiled_cave_1_36: -3436109049467652431
+      tiled_cave_1_37: -4116988750745179266
+      tiled_cave_1_38: 4541791419788743025
+      tiled_cave_1_39: -6285531550164320398
+      tiled_cave_1_4: 7595226279624609421
+      tiled_cave_1_40: -288313746613422816
+      tiled_cave_1_41: 7891653948282400480
+      tiled_cave_1_42: -2984161585574317532
+      tiled_cave_1_43: -249935170542140804
+      tiled_cave_1_44: 885958310015173321
+      tiled_cave_1_45: 1636875075786646133
+      tiled_cave_1_46: 6569374174417838155
+      tiled_cave_1_47: 7108144153543064280
+      tiled_cave_1_48: 6998390613249403222
+      tiled_cave_1_49: -945441092315414722
+      tiled_cave_1_5: 1856893610671045862
+      tiled_cave_1_50: 809010418942054930
+      tiled_cave_1_51: 1868635064555832276
+      tiled_cave_1_52: -7328089798345298216
+      tiled_cave_1_53: -2080880826646185612
+      tiled_cave_1_54: 8653415718769067228
+      tiled_cave_1_55: 3666387193061875171
+      tiled_cave_1_56: -8092074193842788586
+      tiled_cave_1_57: -7369371672803531016
+      tiled_cave_1_58: 4949259044206058065
+      tiled_cave_1_59: 6002064963269375661
+      tiled_cave_1_6: -6341449379104093566
+      tiled_cave_1_60: -3786682577812856267
+      tiled_cave_1_61: -6957825734982437104
+      tiled_cave_1_62: -2142055483230518516
+      tiled_cave_1_63: -6024776562083521087
+      tiled_cave_1_64: 5781708350802363945
+      tiled_cave_1_65: -2345661239290269989
+      tiled_cave_1_66: 3640551421400351251
+      tiled_cave_1_67: 7806686191241061927
+      tiled_cave_1_68: 6408081349077783371
+      tiled_cave_1_69: 3497971069109564900
+      tiled_cave_1_7: -2580854161947438980
+      tiled_cave_1_70: 3883104916754348996
+      tiled_cave_1_71: -5733548100717425720
+      tiled_cave_1_72: -7470293086629847396
+      tiled_cave_1_73: -5905573835686807365
+      tiled_cave_1_8: -1995190302575578526
+      tiled_cave_1_9: 2557221147769842982
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
