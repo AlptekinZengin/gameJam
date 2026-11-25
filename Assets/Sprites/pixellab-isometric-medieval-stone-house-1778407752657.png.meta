@@ -1,0 +1,546 @@
+fileFormatVersion: 2
+guid: 86065bf48ac52ad4a8869a65f080af28
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -994193072385652287
+    second: pixellab-isometric-medieval-stone-house-1778407752657_0
+  - first:
+      213: -3748733446159786741
+    second: pixellab-isometric-medieval-stone-house-1778407752657_1
+  - first:
+      213: 3767093448286865118
+    second: pixellab-isometric-medieval-stone-house-1778407752657_2
+  - first:
+      213: 3441365299349127494
+    second: pixellab-isometric-medieval-stone-house-1778407752657_3
+  - first:
+      213: -5655498281570878617
+    second: pixellab-isometric-medieval-stone-house-1778407752657_4
+  - first:
+      213: -1727251620928460723
+    second: pixellab-isometric-medieval-stone-house-1778407752657_5
+  - first:
+      213: 7717252619083922653
+    second: pixellab-isometric-medieval-stone-house-1778407752657_6
+  - first:
+      213: 8707851277783115765
+    second: pixellab-isometric-medieval-stone-house-1778407752657_7
+  - first:
+      213: -5044748825561215387
+    second: pixellab-isometric-medieval-stone-house-1778407752657_8
+  - first:
+      213: -6098888027620384192
+    second: pixellab-isometric-medieval-stone-house-1778407752657_9
+  - first:
+      213: 4894455682689698403
+    second: pixellab-isometric-medieval-stone-house-1778407752657_10
+  - first:
+      213: 8610948188957396151
+    second: pixellab-isometric-medieval-stone-house-1778407752657_11
+  - first:
+      213: 7466645433075485124
+    second: pixellab-isometric-medieval-stone-house-1778407752657_12
+  - first:
+      213: -1453009496155184608
+    second: pixellab-isometric-medieval-stone-house-1778407752657_13
+  - first:
+      213: -7858192931116448243
+    second: pixellab-isometric-medieval-stone-house-1778407752657_14
+  - first:
+      213: 5142312839963716638
+    second: pixellab-isometric-medieval-stone-house-1778407752657_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pixellab-isometric-medieval-stone-house-1778407752657_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 196
+        width: 50
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c98c4a0baae332f0800000000000000
+      internalID: -994193072385652287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-isometric-medieval-stone-house-1778407752657_1
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 200
+        width: 55
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0d1508dac2d9fbc0800000000000000
+      internalID: -3748733446159786741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-isometric-medieval-stone-house-1778407752657_2
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 196
+        width: 48
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed607d44887674430800000000000000
+      internalID: 3767093448286865118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-isometric-medieval-stone-house-1778407752657_3
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 197
+        width: 52
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6418f02b18f22cf20800000000000000
+      internalID: 3441365299349127494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-isometric-medieval-stone-house-1778407752657_4
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 134
+        width: 53
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76bb22be642a381b0800000000000000
+      internalID: -5655498281570878617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-isometric-medieval-stone-house-1778407752657_5
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 131
+        width: 64
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4867d85dc19708e0800000000000000
+      internalID: -1727251620928460723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-isometric-medieval-stone-house-1778407752657_6
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 130
+        width: 58
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc337a8e50391b60800000000000000
+      internalID: 7717252619083922653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-isometric-medieval-stone-house-1778407752657_7
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 129
+        width: 46
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7a139d99088d870800000000000000
+      internalID: 8707851277783115765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-isometric-medieval-stone-house-1778407752657_8
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 71
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56eca5fdba37df9b0800000000000000
+      internalID: -5044748825561215387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-isometric-medieval-stone-house-1778407752657_9
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 66
+        width: 51
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 042edc4f6a56c5ba0800000000000000
+      internalID: -6098888027620384192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-isometric-medieval-stone-house-1778407752657_10
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 68
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36a8c9fe2899ce340800000000000000
+      internalID: 4894455682689698403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-isometric-medieval-stone-house-1778407752657_11
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 70
+        width: 56
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc491e41cb308770800000000000000
+      internalID: 8610948188957396151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-isometric-medieval-stone-house-1778407752657_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 63
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c9c14e167ade9760800000000000000
+      internalID: 7466645433075485124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-isometric-medieval-stone-house-1778407752657_13
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 5
+        width: 58
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 022a666cf8fd5dbe0800000000000000
+      internalID: -1453009496155184608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-isometric-medieval-stone-house-1778407752657_14
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 0
+        width: 57
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d068154e92712f290800000000000000
+      internalID: -7858192931116448243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixellab-isometric-medieval-stone-house-1778407752657_15
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 3
+        width: 64
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ca7f5684a2d5740800000000000000
+      internalID: 5142312839963716638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pixellab-isometric-medieval-stone-house-1778407752657_0: -994193072385652287
+      pixellab-isometric-medieval-stone-house-1778407752657_1: -3748733446159786741
+      pixellab-isometric-medieval-stone-house-1778407752657_10: 4894455682689698403
+      pixellab-isometric-medieval-stone-house-1778407752657_11: 8610948188957396151
+      pixellab-isometric-medieval-stone-house-1778407752657_12: 7466645433075485124
+      pixellab-isometric-medieval-stone-house-1778407752657_13: -1453009496155184608
+      pixellab-isometric-medieval-stone-house-1778407752657_14: -7858192931116448243
+      pixellab-isometric-medieval-stone-house-1778407752657_15: 5142312839963716638
+      pixellab-isometric-medieval-stone-house-1778407752657_2: 3767093448286865118
+      pixellab-isometric-medieval-stone-house-1778407752657_3: 3441365299349127494
+      pixellab-isometric-medieval-stone-house-1778407752657_4: -5655498281570878617
+      pixellab-isometric-medieval-stone-house-1778407752657_5: -1727251620928460723
+      pixellab-isometric-medieval-stone-house-1778407752657_6: 7717252619083922653
+      pixellab-isometric-medieval-stone-house-1778407752657_7: 8707851277783115765
+      pixellab-isometric-medieval-stone-house-1778407752657_8: -5044748825561215387
+      pixellab-isometric-medieval-stone-house-1778407752657_9: -6098888027620384192
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
