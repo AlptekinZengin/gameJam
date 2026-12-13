@@ -4,7 +4,7 @@ TextureImporter:
   internalIDToNameTable:
   - first:
       213: -7756383145449765831
-    second: Gemini_Generated_Image_nkdya5nkdya5nkdy-ezremove_0
+    second: GameOver_Arkaplan_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,7 +100,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Gemini_Generated_Image_nkdya5nkdya5nkdy-ezremove_0
+      name: GameOver_Arkaplan_0
       rect:
         serializedVersion: 2
         x: 0
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Gemini_Generated_Image_nkdya5nkdya5nkdy-ezremove_0: -7756383145449765831
+      GameOver_Arkaplan_0: -7756383145449765831
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
